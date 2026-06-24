@@ -687,7 +687,7 @@ on:
   pull_request:
     branches: [main, master]
   schedule:
-    - cron: "0 */8 * * *"
+    - cron: "0 0 * * 0"
   workflow_dispatch:
 
 permissions:
@@ -772,7 +772,7 @@ The workflow automatically runs on:
 
 - **Push Events**: Every push to `main` or `master` branches
 - **Pull Requests**: Every pull request targeting `main` or `master`
-- **Scheduled**: Every 8 hours (at 00:00, 08:00, 16:00, and 24:00 UTC) using cron schedule `0 */8 * * *`
+- **Scheduled**: Once a week (every Sunday at 00:00 UTC) using cron schedule `0 0 * * 0`
 - **Manual Trigger**: Can be triggered manually from the GitHub Actions UI using `workflow_dispatch`
 
 The scheduled runs help ensure:
